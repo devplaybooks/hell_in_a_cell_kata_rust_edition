@@ -47,7 +47,7 @@ on the planet; Beaten to death so hard that it's the turned into the finest McRi
 
 Your opponent is CoPilot. Yes, CoPilot; Sam Altman's & Satya Nadella's purloined AI love child currently infesting every
 Microsoft based application it can sink it's binary claws into. *Oh my, how did I ever use Notepad before CoPilot?
-Thank you! Thank you!!! I'll never had to worry about how to end a sentence again!*
+Thank you! Thank you!!! I'll never have to worry about how to end a sentence again!*
 
 GitHub has added an adorable new feature: you can now get code reviews from CoPilot. So, I've taken the error littered
 original version of the [kata](https://github.com/devplaybooks/rust_worlds_simplest_kata), and ran it through a CoPilot code review, to see how well it can do.
